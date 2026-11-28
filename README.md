@@ -1,17 +1,23 @@
-# latihan_firebase
+# Latihan Firebase Auth
 
-A new Flutter project.
+Aplikasi Flutter untuk daftar, login, dan profil menggunakan Firebase Authentication.
 
-## Getting Started
+**Nama:** M. Fiko Baihaqqi  
+**NIM:** 1124160223
 
-This project is a starting point for a Flutter application.
+## Fitur
 
-A few resources to get you started if this is your first Flutter project:
+- Daftar dan login dengan email dan password
+- Menampilkan email, UID, dan tanggal daftar
+- Mengubah nama tampilan dan foto profil
+- Logout
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Download APK
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+[Unduh di halaman Releases](https://github.com/fikobaihaqqi/latihan-firebase/releases/latest)
+
+## Screenshot
+
+| Login | Profile |
+|---|---|
+| <img src="screenshots/login.jpg" width="250"> | <img src="screenshots/profile.jpg" width="250"> |
